@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ballast": {
+      "url": "https://ballast.to/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ballast",
+  "version": "1.0.0",
+  "description": "Manage cold email campaigns, read and reply to Unibox threads, and check domain DNS health in Ballast with confirmation before sending.",
+  "author": {
+    "name": "Ballast",
+    "email": "contact@ballast.to"
+  },
+  "homepage": "https://ballast.to/docs/mcp",
+  "repository": "https://github.com/useballast/ballast-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ballast",
+    "cold-email",
+    "email-outreach",
+    "deliverability",
+    "outbound",
+    "unibox",
+    "dns",
+    "spf",
+    "dkim",
+    "dmarc",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
